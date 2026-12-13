@@ -1,7 +1,7 @@
 
 <?php include "./dbinfo.inc"; ?>
 <html>
-i<body bgcolor="green">
+i<body bgcolor="blue">
 <h1 style="color:blue; font-size:160px">Sample page</h1>
 <?php
 
